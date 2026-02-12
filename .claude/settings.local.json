@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)",
+      "WebFetch(domain:www.geckoterminal.com)",
+      "WebSearch",
+      "WebFetch(domain:apiguide.geckoterminal.com)",
+      "WebFetch(domain:api.geckoterminal.com)",
+      "WebFetch(domain:www.coingecko.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:api-docs.defillama.com)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 20 npm run dev:*)",
+      "Bash(npm run lint:*)",
+      "Bash(timeout 8 tail:*)",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)",
+      "Skill(gsd:new-project)",
+      "Skill(gsd:map-codebase)"
+    ]
+  }
+}
